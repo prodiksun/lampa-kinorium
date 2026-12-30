@@ -1,0 +1,13 @@
+{
+  "enable": true,
+  "dynamic": true,
+  "tree": [
+    "Controller.cs",
+    "ModInit.cs",
+    "ModuleConf.cs",
+    "KinoriumClient.cs",
+    "HistoryParser.cs",
+    "ListParser.cs",
+    "Models.cs"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "secuses": true,
+  "results": [
+    {
+      "title": "Разное",
+      "results": [
+        {
+          "name": "Kinorium",
+          "author": "prodik",
+          "link": "{localhost}/plugins/kinorium.js",
+          "descr": "Списки Кинориума в Lampa",
+          "available_lampa": 1
+        }
+      ],
+      "hpu": "other"
+    }
+  ]
+}
